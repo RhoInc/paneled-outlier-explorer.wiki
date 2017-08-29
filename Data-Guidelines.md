@@ -10,7 +10,7 @@ The following columns are expected in a data file used to create an instance of 
 ## Data Specification
 
 | Settings Variable      | Description               | Default | Required? |
-|:-----------------------|:--------------------------|:--------|:----------|
+|:-----------------------|:--------------------------|:--------|:---------:|
 | measure_col            | Name of Measure or Test   | TEST    | Y         |
 | time_cols[0].value_col | Study Day of Visit        | DY      | Y         |
 | time_cols[1].value_col | Visit Number              | VISITN  | Y         |

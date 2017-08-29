@@ -5,6 +5,7 @@ The Paneled Outlier Explorer is a javascript library that provides paneled line 
 
 ![Paneled Outlier Explorer](https://user-images.githubusercontent.com/5428548/29187466-de7f4202-7ddd-11e7-8c32-8116427533b7.png)
 
+For more information on what you can do with the chart as a user, check out our [technical documentation](https://github.com/RhoInc/paneled-outlier-explorer/wiki/Technical-Documentation)
 ## Background
 
 Coming soon!

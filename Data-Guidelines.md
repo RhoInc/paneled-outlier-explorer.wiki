@@ -17,7 +17,7 @@ The following columns are expected in a data file used to create an instance of 
 | time_cols[2].value_col | Visit Name                | VISIT   | Y         |
 | value_col              | Result or Finding         | STRESN  | Y         |
 | id_col                 | Unique Subject Identifier | USUBJID | Y         |
-| unit_col               | Units                     | STRESU  | Y         |
+| unit_col               | Units                     | STRESU  |           |
 | lln_low                | Lower Limit of Normal     | STRNLO  |           |
 | uln_high               | Upper Limit of Normal     | STRNHI  |           |
 

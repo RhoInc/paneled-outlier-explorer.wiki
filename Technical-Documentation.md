@@ -1,6 +1,5 @@
 # User Requirements
 
-Users can:
 * View multiple subject measures for an individual over time
 * View normal ranges for a measure
 * View all measures

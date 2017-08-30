@@ -7,6 +7,8 @@
 * View an individual measure
 * Hide an individual measure 
 * View a large version of a chart
+* View normal ranges for a measure
+* Click and drag on an area to view multiple data points
 * View a listing of the underlying data
 	
 # Functional Specifications

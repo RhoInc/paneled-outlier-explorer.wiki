@@ -30,6 +30,11 @@ When users hover over a chart, an "x" button appears, but the option will disapp
 ## Normal Ranges
 This feature highlights the normal ranges for a measure by displaying a green rectangle behind the data. This rectangle represents the normal range for each measure and data that falls within the upper and lower limits of the range contains records of participants who are associated with results that are considered normal.
 
+## Brushing to Highlight Data	
+
+Clicking an area and dragging the mouse to encompass a data point will highlight the selected point using an orange line. The selected data point will be highlighted in all of the measure charts in view. When a user clicks outside of the selected data point, the orange line disappears along with the detailed listing.
+
+
 ## Data Listing
 The data listing tab takes the user to another screen to view the underlying data records in the paneled outlier explorer. 
 	

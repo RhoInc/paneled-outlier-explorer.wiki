@@ -40,3 +40,35 @@ The data listing tab takes the user to another screen to view the underlying dat
 	
 ## Pagination
 On the bottom of the page in the data listing, there is pagination and links to other pages of records. Each page defaults to show 25 records, so the pagination allows users to explore more data records than what is presented on the default page.
+
+# Regression Tests
+## Controls
+* Confirm changing the input on the x-axis filter changes the x-axis for the visible charts
+* Confirm unchecking the “Measures” box removes all measures and visible charts
+* Confirm checking the “Measures” box adds all measures and corresponding charts
+* Confirm checking a measure’s box will show a chart corresponding to that measure
+* Confirm unchecking a measure’s box will remove the chart corresponding to that measure
+
+## Charts
+* Confirm chart titles contain name of measure and units it is measured in
+* Confirm hovering over a chart displays a “+” maximize button
+* Confirm clicking on the maximize button enlarges the chart 
+* Confirm hovering over a maximized chart displays a “-“minimize button
+* Confirm clicking on the minimize button minimizes the chart 
+* Confirm hovering over a chart displays an “x” remove button
+* Confirm clicking on the remove button removes the chart from view 
+* Confirm remove button unselects chart title it from the controls menu
+* Confirm reselecting chart in controls menu returns chart to view
+* Confirm normal ranges are displayed in a green rectangle on each visible chart
+* Confirm clicking and dragging the mouse to encompass a data point highlights selected points with an orange line
+* Confirm selected data points are highlighted in orange in all visible charts
+* Confirm selected data points are highlighted in orange in the data listing
+
+## Data Listing
+* Confirm selecting the data listing tab displays another screen with data records
+* Confirm the bottom of the data listing tab has pagination links
+* Confirm each default page displays 25 records
+* Confirm “>” pagination arrows link data records to the next page
+* Confirm “<” pagination arrows link data records to the previous page
+* Confirm pagination “>>” double arrows link data to the last pages of the data record
+* Confirm pagination “<<” double arrows link data to the first pages of the data record

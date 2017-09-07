@@ -1,6 +1,8 @@
 # User Requirements
 
 * View multiple subject measures for an individual over time
+* Select the time variable to display on the x-axis
+* Create custom filters
 * View normal ranges for a measure
 * View all measures
 * Hide all measures
@@ -9,11 +11,13 @@
 * View a large version of a chart
 * Click and drag on an area to view multiple data points
 * View a listing of the underlying data
-* Select the time variable to display on the x-axis
 	
 # Functional Specifications
 ## X-Axis Filter
 The controls contain a filter that lets users choose the display of the x-axis. Users can view the x-axis data by study day, visit number , or visit. The default is to display the x-axis by study day. The x-axis displays the point in time in which the data is collected and manipulating it changes the scale at which the data is plotted. 
+
+## Custom Filters
+The Paneled Outlier Explorer gives users the option to add custom filters. Users can specify a variable they would like to filter by within the settings object, and the chart will allow users to filter by that variable. This option allows further customization and additional filters do not appear by default unless a user or project team requests them. 
 	
 ## Filter by Measure
 This menu is used to filter the lab variable that is displayed in the chart. The default measure is set to display all variables in the data set, but users can uncheck the "Measures" box to remove all measures and their associated charts from view. Users can also use the check boxes to select or unselect any individual pre-defined measure in this filter.  Checking a measure's box will display a chart associated with that measure. Unchecking a measure's box will remove its associated chart from view.
@@ -44,6 +48,7 @@ On the bottom of the page in the data listing, there is pagination and links to 
 # Regression Tests
 ## Controls
 * Confirm changing the input on the x-axis filter changes the x-axis for the visible charts
+* Confirm the following settings renders custom filters: {"filters": ["SITEID", "SEX", "ARM"]}
 * Confirm unchecking the “Measures” box removes all measures and visible charts
 * Confirm checking the “Measures” box adds all measures and corresponding charts
 * Confirm checking a measure’s box will show a chart corresponding to that measure

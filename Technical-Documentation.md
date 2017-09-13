@@ -47,33 +47,33 @@ On the bottom of the page in the data listing, there is pagination and links to 
 
 # Regression Tests
 ## Controls
-* Confirm changing the input on the x-axis filter changes the x-axis for the visible charts
-* Confirm the following settings renders custom filters: {"filters": ["SITEID", "SEX", "ARM"]}
-* Confirm unchecking the “Measures” box removes all measures and visible charts
-* Confirm checking the “Measures” box adds all measures and corresponding charts
-* Confirm checking a measure’s box will show a chart corresponding to that measure
-* Confirm unchecking a measure’s box will remove the chart corresponding to that measure
+ - [X] Confirm changing the input on the x-axis filter changes the x-axis for the visible charts
+ - [X] Confirm the following settings renders custom filters: {"filters": ["SITEID", "SEX", "ARM"]}
+ - [X] Confirm unchecking the “Measures” box removes all measures and visible charts
+ - [X] Confirm checking the “Measures” box adds all measures and corresponding charts
+ - [X] Confirm checking a measure’s box will show a chart corresponding to that measure
+ - [X] Confirm unchecking a measure’s box will remove the chart corresponding to that measure
 
 ## Charts
-* Confirm chart titles contain name of measure and units it is measured in
-* Confirm hovering over a chart displays a “+” maximize button
-* Confirm clicking on the maximize button enlarges the chart 
-* Confirm hovering over a maximized chart displays a “-“minimize button
-* Confirm clicking on the minimize button minimizes the chart 
-* Confirm hovering over a chart displays an “x” remove button
-* Confirm clicking on the remove button removes the chart from view 
-* Confirm remove button unselects chart title it from the controls menu
-* Confirm reselecting chart in controls menu returns chart to view
-* Confirm normal ranges are displayed in a green rectangle on each visible chart
-* Confirm clicking and dragging the mouse to encompass a data point highlights selected points with an orange line
-* Confirm selected data points are highlighted in orange in all visible charts
-* Confirm selected data points are highlighted in orange in the data listing
+ - [X] Confirm chart titles contain name of measure and units it is measured in
+ - [X] Confirm hovering over a chart displays a “+” maximize button
+ - [X] Confirm clicking on the maximize button enlarges the chart
+ - [X] Confirm hovering over a maximized chart displays a “-“minimize button
+ - [X] Confirm clicking on the minimize button minimizes the chart
+ - [X] Confirm hovering over a chart displays an “x” remove button
+ - [X] Confirm clicking on the remove button removes the chart from view
+ - [X] Confirm remove button unselects chart title it from the controls menu
+ - [X] Confirm reselecting chart in controls menu returns chart to view
+ - [X] Confirm normal ranges are displayed in a green rectangle on each visible chart
+ - [X] Confirm clicking and dragging the mouse to encompass a data point highlights selected points with an orange line
+ - [X] Confirm selected data points are highlighted in orange in all visible charts
+ - [X] Confirm selected data points are highlighted in orange in the data listing
 
 ## Data Listing
-* Confirm selecting the data listing tab displays another screen with data records
-* Confirm the bottom of the data listing tab has pagination links
-* Confirm each default page displays 25 records
-* Confirm “>” pagination arrows link data records to the next page
-* Confirm “<” pagination arrows link data records to the previous page
-* Confirm pagination “>>” double arrows link data to the last pages of the data record
-* Confirm pagination “<<” double arrows link data to the first pages of the data record
+ - [X] Confirm selecting the data listing tab displays another screen with data records
+ - [X] Confirm the bottom of the data listing tab has pagination links
+ - [X] Confirm each default page displays 25 records
+ - [X] Confirm “>” pagination arrows link data records to the next page
+ - [X] Confirm “<” pagination arrows link data records to the previous page
+ - [X] Confirm pagination “>>” double arrows link data to the last pages of the data record
+ - [X] Confirm pagination “<<” double arrows link data to the first pages of the data record

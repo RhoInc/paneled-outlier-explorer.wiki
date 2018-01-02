@@ -72,8 +72,11 @@ On the bottom of the page in the data listing, there is pagination and links to 
 ## Data Listing
  - [X] Confirm selecting the data listing tab displays another screen with data records
  - [X] Confirm the bottom of the data listing tab has pagination links
- - [X] Confirm each default page displays 25 records
+ - [X] Confirm each default page displays 10 records
  - [X] Confirm “>” pagination arrows link data records to the next page
  - [X] Confirm “<” pagination arrows link data records to the previous page
  - [X] Confirm pagination “>>” double arrows link data to the last pages of the data record
  - [X] Confirm pagination “<<” double arrows link data to the first pages of the data record
+ - [X] Confirm that Search works to filter the data displayed in the listing
+ - [X] Confirm that Sort works in the listing by clicking on column headers
+ - [X] Confirm that you can export the displayed data to a csv via via the Export: CSV button

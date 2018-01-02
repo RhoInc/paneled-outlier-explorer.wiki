@@ -62,7 +62,7 @@ On the bottom of the page in the data listing, there is pagination and links to 
  - [X] Confirm clicking on the minimize button minimizes the chart
  - [X] Confirm hovering over a chart displays an “x” remove button
  - [X] Confirm clicking on the remove button removes the chart from view
- - [X] Confirm remove button unselects chart title it from the controls menu
+ - [X] Confirm removing the chart also means the chart title is unselected in the controls menu
  - [X] Confirm reselecting chart in controls menu returns chart to view
  - [X] Confirm normal ranges are displayed in a green rectangle on each visible chart
  - [X] Confirm clicking and dragging the mouse to encompass a data point highlights selected points with an orange line

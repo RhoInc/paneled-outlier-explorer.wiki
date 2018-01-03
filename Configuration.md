@@ -23,18 +23,18 @@ an array of each time variable and associated metadata
     "vertical_space": 0
   },
   {
-    "value_col": "VISITN",
-    "type": "ordinal",
-    "label": "Visit Number",
-    "rotate_tick_labels": false,
-    "vertical_space": 0
-  },
-  {
     "value_col": "VISIT",
     "type": "ordinal",
     "label": "Visit",
     "rotate_tick_labels": true,
     "vertical_space": 100
+  },
+  {
+    "value_col": "VISITN",
+    "type": "ordinal",
+    "label": "Visit Number",
+    "rotate_tick_labels": false,
+    "vertical_space": 0
   }
 ]
 ```
@@ -80,7 +80,7 @@ result variable name
 ## settings.id_col
 `string`
 
-ID variable name
+identifier variable name
 
 **default:** `"USUBJID"`
 
@@ -100,7 +100,7 @@ unit variable name
 
 lower limit of normal variable name
 
-**default:** `"STRNLO"`
+**default:** `"STNRLO"`
 
 
 
@@ -109,7 +109,7 @@ lower limit of normal variable name
 
 upper limit of normal variable name
 
-**default:** `"STRNHI"`
+**default:** `"STNRHI"`
 
 
 

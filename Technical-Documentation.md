@@ -11,6 +11,10 @@
 * View a large version of a chart
 * Click and drag on an area to view multiple data points
 * View a listing of the underlying data
+* Search the data listing
+* Sort the data listing
+* Navigate the data listing via pagination controls
+* Export the data listing to a .csv file
 	
 # Functional Specifications
 ## X-Axis Filter
@@ -35,15 +39,22 @@ When users hover over a chart, an "x" button appears, but the option will disapp
 This feature highlights the normal ranges for a measure by displaying a green rectangle behind the data. This rectangle represents the normal range for each measure and data that falls within the upper and lower limits of the range contains records of participants who are associated with results that are considered normal.
 
 ## Brushing to Highlight Data	
-
 Clicking an area and dragging the mouse to encompass a data point will highlight the selected point using an orange line. The selected data point will be highlighted in all of the measure charts in view and in the data listing. When a user clicks outside of the selected data point, the orange line disappears along with the detailed listing.
-
 
 ## Data Listing
 The data listing tab takes the user to another screen to view the underlying data records in the paneled outlier explorer. 
 	
-## Pagination
-On the bottom of the page in the data listing, there is pagination and links to other pages of records. Each page defaults to show 25 records, so the pagination allows users to explore more data records than what is presented on the default page.
+#### Pagination
+If the data doesn't fit on the initial page, then pagination options appear at the bottom right corner. Each page defaults to show 10 records, so the pagination allows users to explore more data records than what is presented on the default page. This feature can be turned on/off by configuring the chart settings.
+	
+#### Search box
+The detailed view allows the user to search for a specific term to locate it in the data. To initiate this feature, users can type text into the box and the entry automatically searches through the data listing and displays results with matching text. The number of records displayed is shown to the right of the search box.  To return to the default data display, the user can click in the search box and delete the entered text. The search feature can be turned on/off by configuring the chart settings.
+	
+#### Sort using Column Header
+Users can click on a column header and sort the data within a column in ascending and descending order. The first time a user clicks the column header, the column is sorted in ascending order and a box appears above the data listing containing the variable name that has been selected and an arrow indicating the direction of the ordered data. When a user clicks the column header a second time, the data will be sorted in descending order and the direction of the arrow in the box above the data listing will change to match the new sort. Clicking on the red 'x' within the box containing the variable name both removes the sorting and closes the box. The sort feature can be turned on/off by configuring the chart settings.
+	
+#### Export Data
+Users can download the data as a CSV by clicking on the 'CSV' button located underneath the chart within the detailed view. The CSV file will contain all of the data if no filters have been utilized. If filters have been used, the CSV file will contain the resulting data. The file will also capture any sorting that has been initialized in the data. The CSV download will be named using the following convention: webchartsTableExport, date, and time. This feature can be turned on/off by configuring the chart settings.
 
 # Regression Tests
 ## Controls

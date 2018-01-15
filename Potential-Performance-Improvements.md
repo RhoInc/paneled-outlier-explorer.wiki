@@ -6,6 +6,8 @@ Below is a list of potential performance improvements to help mitigate the limit
 
 ### Reasonable
 * Limit input data to only those variables required: measure, ID, visit, visit order, visit day, and results, and optionally measure units and limits of normal.
+  * Drop extraneous variables before drawing charts.
+  * Warn user of rendering limitations due to large data files.
 * Replace plot brushing with line click event listeners.
 * [Hide _normal_ participants](https://github.com/RhoInc/paneled-outlier-explorer/issues/45).
   * Opaque-ify normal range.

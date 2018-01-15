@@ -4,7 +4,7 @@ The paneled-outlier-explorer renders multiple plots of results over time in a gr
 ## Ideas
 Below is a list of potential performance improvements to help mitigate the limitations of the browser, ordered roughly from simplest to most difficult:
 
-* Limit input data to only those variables required: measure, ID, visit, visit day, and results, and optionally measure units and limits of normal.
+* Limit input data to only those variables required: measure, ID, visit, visit order, visit day, and results, and optionally measure units and limits of normal.
 * Limit the number of plots visible initially.
 * Replace plot brushing with line click event listeners.
 * Refactor data flow in both paneled-outlier-explorer and webcharts by eliminating unnecessary data variables and transformations.

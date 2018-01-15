@@ -10,6 +10,7 @@ Below is a list of potential performance improvements to help mitigate the limit
 * Refactor data flow in both paneled-outlier-explorer and webcharts by eliminating unnecessary data variables and transformations.
 * Evaluate performance differences between SVG and Canvas.
 * Improve brush-line intersection algorithm.
+* Try out one-dimensional brushing.
 * Rather than tabular files of rows and columns, require nested JSON files with, for example, a measure level, an ID level, and an array consisting of visit and result data.  This structure avoids the repeated text that balloons file size.
 * Render plots, marks, and highlights synchronously (or asynchronously, I'm a little confused with the terminology), e.g. one chart/line/highlight begins rendering only after the previous chart/line/highlight finishes.
   * as in the [progressive rendering](http://bl.ocks.org/syntagmatic/raw/3341641/) of [parallel coordinates plots](https://syntagmatic.github.io/parallel-coordinates/) with [Smart Animating](https://www.paulirish.com/2011/requestanimationframe-for-smart-animating/)

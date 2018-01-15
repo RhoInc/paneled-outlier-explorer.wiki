@@ -2,11 +2,13 @@
 The paneled-outlier-explorer renders multiple plots of results over time in a grid.  Each plot is entirely self-contained with its own container, x- and y-axes, plotting area, marks, and filtered data array.  Consequently a large data file requires significant computation and rendering time which inhibits the usefulness of the tool.
 
 ## Ideas
-Below is a list of potential performance improvements to help mitigate the limitations of the browser:
+Below is a list of potential performance improvements to help mitigate the limitations of the browser, ordered roughly from simplest to most difficult:
 
-* Reduce the number of plots visible at any time.
-* Render plots, marks, and highlights synchronously (or asynchronously, I'm a little confused with the terminology), e.g. one chart/line/highlight begins rendering only after the previous chart finishes.
-* Reduce the size of the input data.
-  * Limit input data to only those variables required: measure, ID, visit, visit day, and results, and optionally measure units and limits of normal.
-  * Transform the data from tabular files of rows and columns into nested JSON data files with, for example, a measure level, an ID level, and an array consisting of visit and result data.
-  * Refactor webcharts data flow to eliminate unnecessary data variables and transformations.
+* Limit input to only those variables required: measure, ID, visit, visit day, and results, and optionally measure units and limits of normal.
+* Limit the number of plots visible initially.
+* Replace plot brushing with line click event listeners.
+* Refactor data flow in both paneled-outlier-explorer and webcharts by eliminating unnecessary data variables and transformations.
+* Improve brush-line intersection algorithm.
+* Rather than tabular files of rows and columns, require nested JSON files with, for example, a measure level, an ID level, and an array consisting of visit and result data.  This structure avoids the repeated text that balloons file size.
+* Render plots, marks, and highlights synchronously (or asynchronously, I'm a little confused with the terminology), e.g. one chart/line/highlight begins rendering only after the previous chart/line/highlight finishes.
+* Evaluate performance differences between SVG and Canvas.

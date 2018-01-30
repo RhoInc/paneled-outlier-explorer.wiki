@@ -19,37 +19,71 @@ measure variable name
 
 an array of each time variable and associated metadata
 
-**default:** none
+**default:** 
+```
+[
+  {
+    "value_col": "VISIT",
+    "type": "ordinal",
+    "order": null,
+    "order_col": "VISITNUM",
+    "label": "Visit",
+    "rotate_tick_labels": true,
+    "vertical_space": 75
+  },
+  {
+    "value_col": "DY",
+    "type": "linear",
+    "order": null,
+    "order_col": "DY",
+    "label": "Study Day",
+    "rotate_tick_labels": false,
+    "vertical_space": 0
+  }
+]
+```
 
 ### settings.time_cols[].value_col
 `string`
 
-Time variable name
+undefined
+
+**default:** `"VISIT"`
 
 ### settings.time_cols[].type
 `string`
 
-Time variable data type
+undefined
+
+**default:** `"ordinal"`
 
 ### settings.time_cols[].label
 `string`
 
-Time variable label
+undefined
+
+**default:** `"Visit"`
 
 ### settings.time_cols[].order_col
 `string`
 
-Time ordering variable
+undefined
+
+**default:** `"VISITNUM"`
 
 ### settings.time_cols[].rotate_tick_labels
 `boolean`
 
-Rotate x-axis tick labels?
+undefined
+
+**default:** `true`
 
 ### settings.time_cols[].vertical_space
 `number`
 
-X-axis vertical space
+undefined
+
+**default:** `75`
 
 
 
@@ -117,12 +151,16 @@ an array of each filter variable and associated metadata
 ### settings.filters[].value_col
 `string`
 
-Variable name
+undefined
+
+**default:** none
 
 ### settings.filters[].label
 `string`
 
-Variable label
+undefined
+
+**default:** none
 
 
 
@@ -131,19 +169,19 @@ Variable label
 
 width and height of small multiples
 
-## settings.multiples_sizing.width
+### settings.multiples_sizing.width
 `number`
 
-Width
+undefined
 
-**default:** `"350"`
+**default:** `350`
 
-## settings.multiples_sizing.height
+### settings.multiples_sizing.height
 `number`
 
-Height
+undefined
 
-**default:** `"175"`
+**default:** `175`
 
 
 
@@ -152,7 +190,7 @@ Height
 
 toggles the display of participants with entirely normal results within each measure
 
-**default:** none
+**default:** `false`
 
 
 
@@ -161,7 +199,7 @@ toggles the display of participants with entirely normal results within each mea
 
 toggles the display of visits with and without data
 
-**default:** none
+**default:** `false`
 
 
 
@@ -170,7 +208,7 @@ toggles the display of visits with and without data
 
 toggles the display of unscheduled visits
 
-**default:** none
+**default:** `false`
 
 
 

@@ -2,6 +2,10 @@
 
 * View multiple subject measures for an individual over time
 * Select the time variable to display on the x-axis
+* View visits without data
+* View unscheduled visits
+* View normal range inliers
+* Select a normal range method
 * Create custom filters
 * View normal ranges for a measure
 * View all measures
@@ -59,6 +63,19 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 # Regression Tests
 ## Controls
  - [X] Confirm changing the input on the x-axis filter changes the x-axis for the visible charts
+ - [X] Confirm that checking the "Visits without data" checkbox shows a timepoint for visits with no associated data points
+ - [X] Confirm that unchecking the "Visits without data" checkbox hides the timepoint for visits with no associated data points
+ - [X] Confirm that checking the "Unscheduled visits" checkbox shows a timepont for unscheduled visits and their associated data
+ - [X] Confirm that unchecking the "Unscheduled visits" checkbox hides the timepoint for unscheduled visits and their associated data
+ - [X] Confirm that checking the "Normal range inliers" checkbox displays participants in each chart without values outside the normal range
+ - [X] Confirm that unchecking the "Normal range inliers" checkbox hides participants in each chart without values outside the normal range
+ - [X] Confirm that selecting "None" from the "Normal range method" dropdown removes the normal ranges from the chart
+ - [X] Confirm that selecting "LLN-ULN" from the "Normal range method" dropdown applies normal ranges based on the high and low range values in the data
+ - [X] Confirm that selecting "Standard Deviation" from the "Normal range method" dropdown displays an option for users to input a custom number of standard deviations
+ - [X] Confirm that entering a value into the "Number of standard deviations" field changes the normal ranges in the chart 
+ - [X] Confirm that selecting "Quantiles" from the "Normal range method" dropdown displays an option for users to input a custom lower and upper quantile
+ - [X] Confirm that entering a value into the "Lower quantile" field changes the lower end of the normal range in the chart  
+ - [X] Confirm that entering a value into the "Upper quantile" field changes the upper end of the normal range in the chart  
  - [X] Confirm the following settings renders custom filters: {"filters": ["SITEID", "SEX", "ARM"]}
  - [X] Confirm unchecking the “Measures” box removes all measures and visible charts
  - [X] Confirm checking the “Measures” box adds all measures and corresponding charts
@@ -67,6 +84,8 @@ Users can download the data as a CSV by clicking on the 'CSV' button located und
 
 ## Charts
  - [X] Confirm chart titles contain name of measure and units it is measured in
+ - [X] Confirm that when the "Normal range inliers" checkbox is unchecked, a box in the lower left of each chart displaying the number of inliers for that measure
+ - [X] Confirm that when the "Normal range inliers" checkbox is checked, the box in the lower left of each chart displaying the number of inliers for that measure disappears
  - [X] Confirm hovering over a chart displays a “+” maximize button
  - [X] Confirm clicking on the maximize button enlarges the chart
  - [X] Confirm hovering over a maximized chart displays a “-“minimize button

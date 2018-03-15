@@ -24,6 +24,12 @@
 ## X-Axis Filter
 The controls contain a filter that lets users choose the display of the x-axis. Users can view the x-axis data by study day, visit number , or visit. The default is to display the x-axis by study day. The x-axis displays the point in time in which the data is collected and manipulating it changes the scale at which the data is plotted. 
 
+## View Visits Without Data
+Users can select the checkbox to view visits that do not contain data. Checking the box will show a timepoint for the visit. Unchecking the checkbox will hide the timepoint for visits without data; visits without data are hidden on default.
+
+## View Unscheduled Visits
+Users can select the checkbox to view data that is not associated with a scheduled visit. Checking the box will show a timepoint for the unscheduled visit and its associated data. Unselecting the checkbox will hide the unscheduled visit timepoint and its data; unscheduled visits are hidden on default.
+
 ## Custom Filters
 The Paneled Outlier Explorer gives users the option to add custom filters. Users can specify a variable they would like to filter by within the settings object, and the chart will allow users to filter by that variable. This option allows further customization and additional filters do not appear by default unless a user or project team requests them. 
 	

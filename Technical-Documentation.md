@@ -24,6 +24,15 @@
 ## X-Axis Filter
 The controls contain a filter that lets users choose the display of the x-axis. Users can view the x-axis data by study day, visit number , or visit. The default is to display the x-axis by study day. The x-axis displays the point in time in which the data is collected and manipulating it changes the scale at which the data is plotted. 
 
+## Inlier Count
+Users can view how many participants fall within the normal range for a measure by observing the small, green box to the bottom-left of each chart. This box contains an integer that corresponds to the number of subjects that fall within the normal range and are excluded from that chart on initial load. When the normal range method changes or is set to "None" the count in the box will change to reflect the new number of participants with inlier data. When there are no participants to display, the box will disappear. The box will reappear when the normal range is manipulated and participants fall within the normal ranges again.
+
+## View Normal Range Inliers
+Participants with data that fall within a normal range for a measure are hidden by default. Users can select the checkbox to view inlier participants. Selecting to view inliers will render their data in each chart and will remove the inlier count to the left of the chart. Selecting to hide inliers will remove the inlier data from each chart and will show the inlier count to the left of each chart.
+
+## Normal Range Controls
+Users can opt to change the method for the normal ranges to the following options: None, LLN-ULN, Standard Deviation, and Quantiles. The default for the normal range controls is set to "LLN-ULN", which is the upper and lower normal range specified in the data. Users may select "None", which will remove the green shading around the normal ranges and will remove the inlier count to the left of the charts. Users may also select "Standard Deviation", which will prompt the user to enter the number of standard deviations they would like to set as the normal range. Altering the default value will change the upper and lower normal range bands in the chart and will change the inlier count to the left of the chart. Users may also select "Quantiles", which prompts the user to enter an upper and lower quantile to set as the normal ranges. Altering the upper quantile will change the upper normal range band in the chart and altering the lower quantile will change the lower normal range band in the chart. Changing the normal ranges may change the number of inliers and the inlier count to the left of the chart will update based on your selections. 
+
 ## View Visits Without Data
 Users can select the checkbox to view visits that do not contain data. Checking the box will show a timepoint for the visit. Unchecking the checkbox will hide the timepoint for visits without data; visits without data are hidden on default.
 
